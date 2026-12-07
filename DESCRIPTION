@@ -2,8 +2,22 @@ Package: stimgate
 Type: Package
 Title: Identify responding cells as outliers
 Version: 0.2.5.9014
-Authors@R: person("Miguel", "Rodo", , "miguel.rodo@uct.ac.za", role = c("aut", "cre"), comment = c(ORCID = "0000-0002-2036-4878"))
-Maintainer: Miguel Rodo <miguel.rodo@uct.ac.za>
+Authors@R: c(
+  person("Miguel J.", "Rodo", email = "miguel.rodo@uct.ac.za",
+         role = c("aut", "cre"),
+         comment = c(ORCID = "0000-0002-2036-4878")),
+  person("Virginie", "Rozot", role = "ctb"),
+  person("Constance", "Schreuder", role = "ctb"),
+  person("Nicole", "Bilek", role = "ctb"),
+  person("Michelle", "Fisher", role = "ctb"),
+  person("Francesca", "Little", role = "ctb"),
+  person("Mark", "Hatherill", role = "ctb"),
+  person("Thomas J.", "Scriba", email = "thomas.scriba@uct.ac.za",
+         role = "ctb"),
+  person("University of Cape Town", role = "cph",
+         comment = "South African Tuberculosis Vaccine Initiative (SATVI)")
+  )
+Maintainer: Miguel J. Rodo <miguel.rodo@uct.ac.za>
 Description: Apply outlier gating function
 License: MIT + file LICENSE
 Encoding: UTF-8
