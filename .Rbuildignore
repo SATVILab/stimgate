@@ -3,3 +3,6 @@
 ^.*\.Rproj$
 ^\.Rproj\.user$
 ^LICENSE\.md$
+^AGENTS\.md$
+^_dependencies\.R$
+^\.comp/(agent|notes|artefacts)($|/)
