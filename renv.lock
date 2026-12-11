@@ -1793,7 +1793,7 @@
     },
     "projr": {
       "Package": "projr",
-      "Version": "0.23.1",
+      "Version": "0.23.3",
       "Source": "GitHub",
       "Title": "Facilitate Reproducible and Archived Projects",
       "Authors@R": "c( person(\"Miguel\", \"Rodo\", email = \"miguel.rodo@uct.ac.za\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0002-2036-4878\")), person(\"Alexander\", \"Peslyak\", role = \"ctb\", comment = \"Bundled MD5 implementation\"), person(\"BLAKE3 team\", role = \"ctb\", comment = \"Bundled BLAKE3 portable C implementation (CC0 1.0)\"), person(\"usethis authors\", role = \"cph\", comment = \"Licence templates in inst/templates\") )",
@@ -1866,8 +1866,8 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "SATVILab",
       "RemoteRepo": "projr",
-      "RemoteRef": "3efb2a321e80505ba2013cbd23f462fe92071cfd",
-      "RemoteSha": "3efb2a321e80505ba2013cbd23f462fe92071cfd"
+      "RemoteRef": "27338706d12a5e6b89c0e90a09c50dba1f7e49d0",
+      "RemoteSha": "27338706d12a5e6b89c0e90a09c50dba1f7e49d0"
     },
     "promises": {
       "Package": "promises",
@@ -2039,16 +2039,19 @@
     },
     "renvvv": {
       "Package": "renvvv",
-      "Version": "0.8.0",
+      "Version": "0.9.0",
       "Source": "GitHub",
-      "Title": "Robust 'renv' Package Restore and Update Functions",
+      "Title": "Resilient Package Provisioning with 'renv'",
       "Authors@R": "person(\"Miguel\", \"Rodo\", , \"rdxmig002@myuct.ac.za\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0002-2036-4878\"))",
-      "Description": "Provides more robust 'renv' restore and update functions that continue past individual package failures, retry them individually, and report what could not be installed. Unlike the standard 'renv::restore()', which stops on the first error, these functions allow the installation process to proceed for all packages that can be successfully restored.",
+      "Description": "Installs, restores, and updates R packages with 'renv', reporting individual failures while attempting independent packages. Supports project initialization, cache inspection and prewarming, and isolated provisioning for development containers and other shared computing environments. Exact restores preserve the lockfile and report any unresolved packages.",
       "License": "MIT + file LICENSE",
       "URL": "https://github.com/MiguelRodo/renvvv",
       "BugReports": "https://github.com/MiguelRodo/renvvv/issues",
       "Encoding": "UTF-8",
       "Roxygen": "list(markdown = TRUE)",
+      "Depends": [
+        "R (>= 4.0.0)"
+      ],
       "Imports": [
         "renv",
         "cli",
@@ -2062,11 +2065,8 @@
         "mockery",
         "BiocManager",
         "knitr",
-        "mockery",
-        "rcmdcheck",
         "rmarkdown",
-        "testthat (>= 3.0.0)",
-        "microbenchmark",
+        "testthat (>= 3.1.7)",
         "fs",
         "jsonlite",
         "pak",
@@ -2081,8 +2081,8 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "MiguelRodo",
       "RemoteRepo": "renvvv",
-      "RemoteRef": "127bda660cfa18a9bf0dfa326c2bd469479464d0",
-      "RemoteSha": "127bda660cfa18a9bf0dfa326c2bd469479464d0"
+      "RemoteRef": "fc298ad2fe8859e57efd37dd9edf4fafb245bda2",
+      "RemoteSha": "fc298ad2fe8859e57efd37dd9edf4fafb245bda2"
     },
     "rlang": {
       "Package": "rlang",
