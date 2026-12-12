@@ -36,6 +36,23 @@ settings.
 
 ## Installation
 
+To install the released package with its Bioconductor dependencies, run
+
+```r
+if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
+BiocManager::install("stimgate", site_repository = "https://satvilab.r-universe.dev")
+packageVersion("stimgate")
+```
+
+Before calling `gateStim()`, check that the sample identifiers match the
+metadata and that each stimulated sample has its intended control. The
+default cytokine gate uses co-expression. To reproduce the older antimode
+rule, pass `stimControl(cytPosMethod = "antimode")` as the control object.
+Record the package version, control settings and input transformation with
+your results. The minimal example below uses the bundled data.
+
+### Development version
+
 The development version can be installed from GitHub. `stimgate` depends
 on Bioconductor flow-cytometry packages, including `flowCore` and
 `flowWorkspace`.
