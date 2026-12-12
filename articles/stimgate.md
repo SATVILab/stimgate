@@ -162,13 +162,13 @@ To save the positive cells as FCS files, see
 ``` r
 
 sessionInfo()
-#> R version 4.6.1 (2026-06-24)
+#> R version 4.6.2 (2026-10-29)
 #> Platform: x86_64-pc-linux-gnu
-#> Running under: Ubuntu 24.04.5 LTS
+#> Running under: Ubuntu 26.04.1 LTS
 #> 
 #> Matrix products: default
 #> BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
 #> 
 #> locale:
 #>  [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
@@ -183,31 +183,30 @@ sessionInfo()
 #> [1] stats     graphics  grDevices utils     datasets  methods   base     
 #> 
 #> other attached packages:
-#> [1] stimgate_0.99.36-1
+#> [1] stimgate_0.99.36
 #> 
 #> loaded via a namespace (and not attached):
-#>  [1] utf8_1.2.6           tidyr_1.3.2          sass_0.4.10         
-#>  [4] generics_0.1.4       lattice_0.22-9       digest_0.6.39       
-#>  [7] magrittr_2.0.5       evaluate_1.0.5       grid_4.6.1          
-#> [10] RColorBrewer_1.1-3   fastmap_1.2.0        Matrix_1.7-5        
+#>  [1] utf8_1.2.6           tidyr_1.3.2          sass_0.5.0          
+#>  [4] generics_0.1.4       lattice_0.23-1       digest_0.6.39       
+#>  [7] magrittr_2.0.5       evaluate_1.0.5       grid_4.6.2          
+#> [10] RColorBrewer_1.1-3   fastmap_1.2.0        Matrix_1.7-6        
 #> [13] jsonlite_2.0.0       graph_1.90.0         BiocManager_1.30.27 
 #> [16] mgcv_1.9-4           purrr_1.2.2          flowWorkspace_4.24.0
 #> [19] scales_1.4.0         XML_3.99-0.25        Rgraphviz_2.56.0    
-#> [22] textshaping_1.0.5    jquerylib_0.1.4      cli_3.6.6           
+#> [22] textshaping_1.1.0    jquerylib_0.1.4      cli_3.6.6           
 #> [25] rlang_1.3.0          RProtoBufLib_2.24.0  Biobase_2.72.0      
-#> [28] cowplot_1.2.0        splines_4.6.1        scam_1.2-23         
+#> [28] cowplot_1.2.0        splines_4.6.2        scam_1.2-23         
 #> [31] withr_3.0.3          cachem_1.1.0         yaml_2.3.12         
-#> [34] otel_0.2.0           cytolib_2.24.0       tools_4.6.1         
-#> [37] ncdfFlow_2.58.0      dplyr_1.2.1          ggplot2_4.0.3       
-#> [40] BiocGenerics_0.58.1  vctrs_0.7.3          R6_2.6.1            
-#> [43] matrixStats_1.5.0    stats4_4.6.1         lifecycle_1.0.5     
+#> [34] otel_0.3.0           cytolib_2.24.0       tools_4.6.2         
+#> [37] ncdfFlow_2.58.0      dplyr_1.2.1          ggplot2_4.0.5       
+#> [40] BiocGenerics_0.58.1  vctrs_0.7.4          R6_2.6.1            
+#> [43] matrixStats_1.5.0    stats4_4.6.2         lifecycle_1.0.5     
 #> [46] S4Vectors_0.50.3     fs_2.1.0             flowCore_2.24.0     
-#> [49] htmlwidgets_1.6.4    ragg_1.5.2           pkgconfig_2.0.3     
-#> [52] desc_1.4.3           pkgdown_2.2.1        pillar_1.11.1       
-#> [55] bslib_0.12.0         gtable_0.3.6         glue_1.8.1          
-#> [58] data.table_1.18.6.1  systemfonts_1.3.2    xfun_0.62           
-#> [61] tibble_3.3.1         tidyselect_1.2.1     knitr_1.52          
-#> [64] farver_2.1.2         nlme_3.1-169         htmltools_0.5.9     
-#> [67] labeling_0.4.3       rmarkdown_2.32       compiler_4.6.1      
-#> [70] S7_0.2.2
+#> [49] ragg_1.6.0           pkgconfig_2.0.3      desc_1.4.3          
+#> [52] pkgdown_2.2.1        pillar_1.11.1        bslib_0.12.0        
+#> [55] gtable_0.3.6         glue_1.8.1           data.table_1.18.6.1 
+#> [58] systemfonts_1.3.6    xfun_0.63            tibble_3.3.1        
+#> [61] tidyselect_1.2.1     knitr_1.52           farver_2.1.2        
+#> [64] nlme_3.1-171         htmltools_0.5.9      labeling_0.4.3      
+#> [67] rmarkdown_2.32       compiler_4.6.2       S7_1.0.1
 ```
