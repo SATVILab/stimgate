@@ -68,6 +68,9 @@ jobs:
         if: steps.stable.outputs.version != ''
         with:
           use-public-rspm: true
+      - name: Install HDF5 build prerequisites
+        if: steps.stable.outputs.version != ''
+        run: sudo apt-get update -qq && sudo apt-get install -y libcurl4-openssl-dev libssl-dev
       - uses: r-lib/actions/setup-r-dependencies@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05 # v2.14.0
         if: steps.stable.outputs.version != ''
         with:
