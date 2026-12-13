@@ -205,7 +205,7 @@ gateStim(
 #> getting clustered and/or controlled gates
 #> getting cyt combn frequencies
 #> batch 2 of 2
-#> [1] "/tmp/RtmpW1St5A/custom_gating_1e121fccbc22"
+#> [1] "/tmp/RtmpYDgiFa/custom_gating_1d6c7fc7145a"
 
 # Gate in-memory matrices; column names act as channels and markers
 matrices <- lapply(seq_along(gs), function(i) {
@@ -228,5 +228,5 @@ gateStim(
 #> getting clustered and/or controlled gates
 #> getting cyt combn frequencies
 #> batch 2 of 2
-#> [1] "/tmp/RtmpW1St5A/matrix_gating_1e1219484c52"
+#> [1] "/tmp/RtmpYDgiFa/matrix_gating_1d6c38669210"
 ```
