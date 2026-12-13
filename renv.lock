@@ -1793,11 +1793,11 @@
     },
     "projr": {
       "Package": "projr",
-      "Version": "0.23.3",
+      "Version": "0.25.0",
       "Source": "GitHub",
       "Title": "Facilitate Reproducible and Archived Projects",
-      "Authors@R": "c( person(\"Miguel\", \"Rodo\", email = \"miguel.rodo@uct.ac.za\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0002-2036-4878\")), person(\"Alexander\", \"Peslyak\", role = \"ctb\", comment = \"Bundled MD5 implementation\"), person(\"BLAKE3 team\", role = \"ctb\", comment = \"Bundled BLAKE3 portable C implementation (CC0 1.0)\"), person(\"usethis authors\", role = \"cph\", comment = \"Licence templates in inst/templates\") )",
-      "Maintainer": "Miguel Rodo <miguel.rodo@uct.ac.za>",
+      "Authors@R": "c( person(\"Miguel J.\", \"Rodo\", email = \"miguel.rodo@outlook.com\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0002-2036-4878\")), person(\"Alexander\", \"Peslyak\", role = \"ctb\", comment = \"Bundled MD5 implementation\"), person(\"BLAKE3 team\", role = \"ctb\", comment = \"Bundled BLAKE3 portable C implementation (CC0 1.0)\"), person(\"usethis authors\", role = \"cph\", comment = \"Licence templates in inst/templates\") )",
+      "Maintainer": "Miguel J. Rodo <miguel.rodo@outlook.com>",
       "Description": "Run R scripts and render 'Quarto', 'R Markdown' and 'bookdown' documents in a configured order. Record file hashes for each version of an analysis. Archive inputs and outputs locally, in 'GitHub' releases, in 'Amazon S3' (Simple Storage Service) compatible buckets or on 'Hugging Face', and restore the inputs for a checked-out version.",
       "License": "MIT + file LICENSE",
       "Copyright": "2022 projr authors. See COPYRIGHTS for the bundled MD5 and BLAKE3 code.",
@@ -1861,13 +1861,13 @@
       "BugReports": "https://github.com/SATVILab/projr/issues",
       "VignetteBuilder": "knitr",
       "Config/roxygen2/version": "8.1.2",
-      "Author": "Miguel Rodo [aut, cre] (<https://orcid.org/0000-0002-2036-4878>), Alexander Peslyak [ctb] (Bundled MD5 implementation), BLAKE3 team [ctb] (Bundled BLAKE3 portable C implementation (CC0 1.0)), usethis authors [cph] (Licence templates in inst/templates)",
+      "Author": "Miguel J. Rodo [aut, cre] (<https://orcid.org/0000-0002-2036-4878>), Alexander Peslyak [ctb] (Bundled MD5 implementation), BLAKE3 team [ctb] (Bundled BLAKE3 portable C implementation (CC0 1.0)), usethis authors [cph] (Licence templates in inst/templates)",
       "RemoteType": "github",
       "RemoteHost": "api.github.com",
       "RemoteUsername": "SATVILab",
       "RemoteRepo": "projr",
-      "RemoteRef": "27338706d12a5e6b89c0e90a09c50dba1f7e49d0",
-      "RemoteSha": "27338706d12a5e6b89c0e90a09c50dba1f7e49d0"
+      "RemoteRef": "11970bc74a7829897d22d1719f975f1c844ebf49",
+      "RemoteSha": "11970bc74a7829897d22d1719f975f1c844ebf49"
     },
     "promises": {
       "Package": "promises",
