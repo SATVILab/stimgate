@@ -2,7 +2,7 @@
 
 ## Authors
 
-- **[Miguel Rodo](https://github.com/miguelrodo)**. Author, maintainer.
+- **Miguel J. Rodo**. Author, maintainer.
   [](https://orcid.org/0000-0002-2036-4878)
 
 ## Citation
@@ -15,7 +15,7 @@ package version 0.99.36, <https://satvilab.github.io/stimgate/>.
 
     @Manual{,
       title = {stimgate: Identify Responding Cells as Outliers},
-      author = {Miguel Rodo},
+      author = {Miguel J. Rodo},
       year = {2026},
       note = {R package version 0.99.36},
       url = {https://satvilab.github.io/stimgate/},
